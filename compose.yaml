@@ -16,7 +16,7 @@ services:
       retries: 10
 
   rabbitmq:
-    image: rabbitmq:4.2-management-alpine
+    image: rabbitmq:4.4-management-alpine
     environment:
       RABBITMQ_DEFAULT_USER: contracthawk
       RABBITMQ_DEFAULT_PASS: contracthawk

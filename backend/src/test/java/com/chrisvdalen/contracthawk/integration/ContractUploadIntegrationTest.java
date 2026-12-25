@@ -39,7 +39,7 @@ class ContractUploadIntegrationTest {
             .withPassword("contracthawk");
 
     @Container
-    static RabbitMQContainer rabbit = new RabbitMQContainer("rabbitmq:4.2-management-alpine");
+    static RabbitMQContainer rabbit = new RabbitMQContainer("rabbitmq:4.4-management-alpine");
 
     @DynamicPropertySource
     static void props(DynamicPropertyRegistry registry) {

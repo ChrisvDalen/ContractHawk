@@ -69,7 +69,7 @@ src/app/
 
 ## Tech stack
 
-- Java 25, Spring Boot 4.1, Maven
+- Java 25, Spring Boot 4.2, Maven
 - PostgreSQL, Flyway migrations
 - RabbitMQ (retry + dead-letter)
 - Angular 22 (standalone, zoneless components)
